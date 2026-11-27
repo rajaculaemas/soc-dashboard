@@ -16,14 +16,13 @@ Platform terpadu **Security Operations Center (SOC)** berskala enterprise yang m
 1. [Tentang Aplikasi](#-tentang-aplikasi)
 2. [Fitur-Fitur Utama](#-fitur-fitur-utama)
 3. [Spesifikasi & Persyaratan Sistem](#-spesifikasi--persyaratan-sistem)
-4. [Sistem Proteksi & Manajemen Lisensi (Hardware-Locked)](#-sistem-proteksi--manajemen-lisensi-hardware-locked)
-5. [Panduan Instalasi Step-by-Step](#-panduan-instalasi-step-by-step)
-6. [Konfigurasi Environment (.env.local)](#-konfigurasi-environment-envlocal)
-7. [Menjalankan Aplikasi & Telegram Bot Control](#-menjalankan-aplikasi--telegram-bot-control)
-8. [Panduan Login Pertama Kali ke Aplikasi via UI](#-panduan-login-pertama-kali-ke-aplikasi-via-ui)
-9. [Perintah Operasional & Backup Script](#-perintah-operasional--backup-script)
-10. [Struktur Direktori Repositori](#-struktur-direktori-repositori)
-11. [Troubleshooting Umum](#-troubleshooting-umum)
+4. [Panduan Instalasi Step-by-Step](#-panduan-instalasi-step-by-step)
+5. [Konfigurasi Environment (.env.local)](#-konfigurasi-environment-envlocal)
+6. [Menjalankan Aplikasi & Telegram Bot Control](#-menjalankan-aplikasi--telegram-bot-control)
+7. [Panduan Login Pertama Kali ke Aplikasi via UI](#-panduan-login-pertama-kali-ke-aplikasi-via-ui)
+8. [Perintah Operasional & Backup Script](#-perintah-operasional--backup-script)
+9. [Struktur Direktori Repositori](#-struktur-direktori-repositori)
+10. [Troubleshooting Umum](#-troubleshooting-umum)
 
 ---
 
