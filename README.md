@@ -8,7 +8,7 @@
 [![Prisma](https://img.shields.io/badge/Prisma-v6.2-2D3748.svg)](https://www.prisma.io/)
 [![PM2](https://img.shields.io/badge/PM2-Process%20Manager-2B037A.svg)](https://pm2.keymetrics.io/)
 
-Platform terpadu **Security Operations Center (SOC)** berskala enterprise yang mengonsolidasikan pemantauan keamanan (*Single Pane of Glass*), manajemen kasus, alur eskalasi insiden berjenjang, serta otomasi investigasi berbasis **Kecerdasan Buatan (AI)** dari berbagai solusi SIEM dan XDR terkemuka: **IBM QRadar**, **Wazuh**, **Stellar Cyber**, dan **SOCFortress**.
+Platform terpadu **Security Operations Center (SOC)** berskala enterprise yang mengonsolidasikan pemantauan keamanan (*Single Pane of Glass*), manajemen kasus, alur eskalasi insiden berjenjang, serta otomasi investigasi berbasis **AI** dari berbagai solusi SIEM dan XDR: **IBM QRadar**, **Wazuh**, **Stellar Cyber**, dan **SOCFortress**.
 
 ---
 
@@ -30,7 +30,7 @@ Platform terpadu **Security Operations Center (SOC)** berskala enterprise yang m
 
 SOC Dashboard dirancang untuk memecahkan masalah klasik pada operasional tim keamanan siber:
 - **Alert Fatigue & Fragmentasi**: Analis tidak perlu lagi membuka puluhan tab browser untuk konsol SIEM yang berbeda. Semua alert distandarisasi ke dalam format seragam.
-- **Investigasi AI Berkonteks (SOCGPT)**: Mengintegrasikan LLM secara natif dengan *Function Calling* (20+ tools) untuk kueri log langsung ke SIEM, pengecekan reputasi ancaman, hingga generate laporan resmi Word (`.docx`).
+- **Investigasi AI Berkonteks (SOCGPT)**: Mengintegrasikan LLM secara natif dengan *Function Calling* (20+ tools) untuk kueri log langsung ke SIEM, pengecekan reputasi ancaman, hingga generate laporan dalam format Word (`.docx`).
 - **Zero Information Loss pada Eskalasi**: Alur eskalasi L1 $\rightarrow$ L2 $\rightarrow$ L3 terhubung langsung dengan Telegram Bot interaktif yang mencatat audit trail secara instan.
 - **Standarisasi Triage**: Dilengkapi dengan *AI Alert Auto-Handling* (3-Tier Fallback Strategy) dan *AI Quality Scoring Engine* (penilaian kualitas investigasi analis berskala 10 poin).
 
